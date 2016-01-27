@@ -18,7 +18,7 @@ GitHub 接続設定
 SSH認証鍵を作成する。  
 
 ```
-$ ssh-keygen -t rsa -N "" -f ~/.ssh/github
+$ ssh-keygen -t rsa -N "" -f ~/.ssh/github.com
 ```
 
 作成した鍵を使用するように設定する。  
@@ -26,13 +26,13 @@ $ ssh-keygen -t rsa -N "" -f ~/.ssh/github
 ```
 $ vi ~/.ssh/config
 Host github.com
-    IdentityFile ~/.ssh/github
+    IdentityFile ~/.ssh/github.com
 ```
 
 [GitHub](https://github.com/settings/ssh) にSSH公開鍵を登録する。
 
 ```
-$ cat ~/.ssh/github.pub
+$ cat ~/.ssh/github.com.pub
 ```
 
 
